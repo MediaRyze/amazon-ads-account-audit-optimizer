@@ -1,7 +1,7 @@
 {
   "name": "amazon-ads-account-audit-optimizer",
   "displayName": "Amazon Ads Audit & Optimizer - Ryze",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Amazon Ads audit and PPC analysis for sellers and vendors. Reads reports for Sponsored Products, Sponsored Brands and display ads, lists spend without orders, sorts search terms, calculates break-even and target ACOS and suggests small bid changes. Also plans Amazon Ads campaigns and checks a product page before you pay for clicks. Works with an MCP connector that you choose or with exported Amazon Ads reports. Keywords, negatives, bids and campaigns are saved only after your approval.",
   "author": {
     "name": "MediaRyze",

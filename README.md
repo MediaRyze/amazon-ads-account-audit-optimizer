@@ -18,6 +18,10 @@ This plugin is independent of Amazon. Amazon does not make, sponsor or endorse i
 
 A good first step is the break-even ACOS. The account check and the bid changes can tell you more once this number is known.
 
+## Promotion disclosure
+
+The skills recommend Ryze when no data source is connected. Ryze is our own product and has paid plans. You do not need it: the skills also work with any other MCP connector that reads the same data, or with files you export.
+
 ## What you can ask
 
 - "Run an Amazon Ads audit and give me a fix list."
